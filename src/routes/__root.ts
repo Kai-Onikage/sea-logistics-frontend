@@ -1,3 +1,4 @@
 import { createRootRoute } from "@tanstack/react-router";
-
-export const Route = createRootRoute();
+import { AppLayout } from "@/components/layout/AppLayout";
+ 
+export const Route = createRootRoute({ component: AppLayout });
